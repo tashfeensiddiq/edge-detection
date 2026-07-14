@@ -1,0 +1,127 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f4f6f8;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+.app{
+    padding:20px;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.upload-container{
+    display:flex;
+    justify-content:center;
+    margin-bottom:20px;
+}
+
+.toolbar{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:20px;
+    flex-wrap:wrap;
+}
+
+.toolbar-btn{
+    padding:10px 18px;
+    border:none;
+    background:#1976d2;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.toolbar-btn:hover{
+    background:#1565c0;
+}
+
+.active{
+    background:#0d47a1;
+}
+
+.canvas-container{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    align-items:flex-start;
+}
+
+.canvas-box{
+    background:white;
+    border-radius:8px;
+    padding:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+}
+
+.canvas-title{
+    text-align:center;
+    margin-bottom:10px;
+    font-weight:bold;
+}
+
+.canvas-wrapper{
+    width:700px;
+    height:700px;
+    overflow:auto;
+    border:1px solid #ccc;
+    background:white;
+}
+
+canvas{
+    display:block;
+}
+
+.zoom-toolbar{
+
+    display:flex;
+
+    gap:8px;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:10px;
+
+}
+
+.zoom-btn{
+
+    width:40px;
+
+    height:32px;
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:5px;
+
+    background:#1976d2;
+
+    color:white;
+
+}
+
+.zoom-btn:hover{
+
+    background:#1565c0;
+
+}
+
+.zoom-text{
+
+    font-weight:bold;
+
+}
